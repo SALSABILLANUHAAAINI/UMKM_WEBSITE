@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Prata&family=Raleway:wght@400;600&display=swap');
+
+/* General */
+body {
+    font-family: 'Raleway', sans-serif;
+    background: #fdfae9; /* krem lembut */
+    margin: 0;
+    padding: 0;
+    color: #4a3220;
+}
+
+.service-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.service-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.service-title {
+    font-size: 2.2rem;
+    font-family: 'Prata', serif;
+    font-weight: 400;
+    color: #4a3220;
+    margin-bottom: 15px;
+}
+
+.service-subtitle {
+    font-size: 1rem;
+    color: #5a4633;
+    font-weight: 400;
+}
+
+/* Form */
+.service-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Block */
+.form-block {
+    padding: 25px;
+    background: #d7e2ec; /* biru pastel */
+    border-radius: 15px;
+    box-shadow: inset 0 0 6px rgba(0,0,0,0.05);
+}
+
+.block-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    font-family: 'Prata', serif;
+    color: #4a3220;
+}
+
+/* Input */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+    color: #4a3220;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px 14px;
+    border: 1px solid #b5b5b5;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    font-family: 'Raleway', sans-serif;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #4a3220;
+    outline: none;
+    box-shadow: 0 0 6px rgba(74,50,32,0.25);
+}
+
+/* Button */
+.btn-submit {
+    background: #4a3220;
+    color: #fff;
+    font-size: 1.05rem;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-submit:hover {
+    background: #2f1f12;
+}

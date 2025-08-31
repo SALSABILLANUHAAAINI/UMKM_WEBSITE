@@ -1,0 +1,184 @@
+/* dashboard.css */
+
+/* General Layout */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafb;
+  color: #333;
+}
+
+/* Hero Section */
+.admin-hero {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  padding: 4rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.admin-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.admin-hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Statistik Card */
+.stat-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Quick Card */
+.quick-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.quick-card:hover {
+  background: #f0f7ff;
+  transform: translateY(-5px);
+}
+
+.quick-card img {
+  border-radius: 50%;
+  background: #f3f4f6;
+  padding: 0.5rem;
+}
+
+/* Preview Card */
+.preview-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.preview-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.preview-image {
+  width: 100%;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.preview-desc {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Produk Card */
+.produk-card {
+  background: #fff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.produk-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Gambar Produk */
+.produk-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Body Produk */
+.produk-body {
+  padding: 1rem;
+}
+
+.produk-body h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.produk-sub {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+
+.produk-price {
+  font-weight: bold;
+  color: #1e40af; /* biru */
+  margin-bottom: 0.5rem;
+}
+
+.produk-desc {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* Footer Produk */
+.produk-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1rem 1rem;
+}
+
+.produk-footer button {
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.btn-edit {
+  background: #fbbf24; /* kuning */
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background: #f59e0b;
+}
+
+.btn-hapus {
+  background: #ef4444; /* merah */
+  color: #fff;
+}
+
+.btn-hapus:hover {
+  background: #dc2626;
+}
